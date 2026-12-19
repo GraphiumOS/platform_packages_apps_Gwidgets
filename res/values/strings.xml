@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widgets</string>
+    <string name="app_subtitle">Material You widgets crafted for your home screen</string>
+
+    <!-- Categories -->
+    <string name="category_all_widgets">All Widgets</string>
+    <string name="category_tasks">Tasks &amp; Tools</string>
+    <string name="category_communication">Calls &amp; SMS</string>
+    <string name="category_time_media">Time &amp; Media</string>
+    <string name="category_all_clocks">Clocks</string>
+    <string name="category_future_clocks">Future Lab</string>
+    <string name="category_classic_clocks">Classic</string>
+    <string name="category_coming_soon">More Soon</string>
+    <string name="section_clock_widgets">Graphium Widget Collection</string>
+    <string name="section_clock_subtitle">Dynamic Material You · Tap to launch · Long-press any widget to customize</string>
+    <string name="badge_future_lab">FUTURE</string>
+
+    <!-- Classic widget names & descriptions -->
+    <string name="widget_scalloped_analog_name">Graphium Scalloped Analog</string>
+    <string name="widget_scalloped_analog_desc">Soft 12-petal shallow Material You scalloped analog clock with rounded hands.</string>
+    <string name="widget_scalloped_analog_size">2 × 2 · Resizable</string>
+
+    <string name="widget_stacked_digital_name">Graphium Stacked Digital</string>
+    <string name="widget_stacked_digital_desc">Capsule-shaped stacked digital clock with date and next alarm indicator.</string>
+    <string name="widget_stacked_digital_size">2 × 2 · Resizable</string>
+
+    <string name="widget_capsule_digital_name">Graphium Capsule Digital</string>
+    <string name="widget_capsule_digital_desc">Inline hour:minute capsule clock with date and live next alarm pill.</string>
+    <string name="widget_capsule_digital_size">4 × 2 · Resizable</string>
+
+    <string name="stacked_next_alarm_sample">Mon, 09:30 AM</string>
+    <string name="stacked_no_alarm">No alarm</string>
+    <string name="stacked_alarm_content_desc">Next alarm</string>
+
+    <string name="widget_pill_digital_name">Graphium Pill Digital</string>
+    <string name="widget_pill_digital_desc">Clean horizontal Material You pill displaying bold time and today\'s date.</string>
+    <string name="widget_pill_digital_size">4 × 1 · Resizable</string>
+
+    <string name="widget_minimal_analog_name">Graphium Minimal Analog</string>
+    <string name="widget_minimal_analog_desc">Circular Graphium dial with 12-hour markers, sleek hands, and sweeping second needle.</string>
+    <string name="widget_minimal_analog_size">2 × 2 · Resizable</string>
+
+    <string name="widget_squircle_analog_name">Graphium Squircle Analog</string>
+    <string name="widget_squircle_analog_desc">Soft rounded-square dial with cardinal markers and geometric Graphium hands.</string>
+    <string name="widget_squircle_analog_size">2 × 2 · Resizable</string>
+
+    <string name="widget_world_clock_name">Graphium World Clock</string>
+    <string name="widget_world_clock_desc">Local time paired with two customizable world cities in a Material You card.</string>
+    <string name="widget_world_clock_size">4 × 2 · Configurable</string>
+
+    <!-- Future Lab widget names & descriptions -->
+    <string name="widget_orbital_analog_name">Graphium Orbital Chrono</string>
+    <string name="widget_orbital_analog_desc">Planetary HUD dial with orbiting ring hands and a sweeping comet-tail seconds beacon.</string>
+    <string name="widget_orbital_analog_size">2 × 2 · Resizable</string>
+
+    <string name="widget_clover_analog_name">Graphium Clover Morph</string>
+    <string name="widget_clover_analog_desc">Expressive 4-petal organic silhouette with a layered two-tone core and geometric hands.</string>
+    <string name="widget_clover_analog_size">2 × 2 · Resizable</string>
+
+    <string name="widget_split_flap_name">Graphium Split-Flap Matrix</string>
+    <string name="widget_split_flap_desc">Neo-futuristic mechanical flip tiles for hours and minutes with live ticking seconds.</string>
+    <string name="widget_split_flap_size">4 × 2 · Resizable</string>
+
+    <string name="widget_cyber_hud_name">Graphium Cyber HUD</string>
+    <string name="widget_cyber_hud_desc">Tactical telemetry clock with monospace live seconds, system header, and next alarm readout.</string>
+    <string name="widget_cyber_hud_size">4 × 2 · Resizable</string>
+    <string name="hud_header_label">GRAPHIUM // SYNC</string>
+    <string name="hud_alarm_sample">ALM // Mon, 09:30 AM</string>
+    <string name="hud_alarm_prefix">ALM // %1$s</string>
+    <string name="hud_alarm_standby">ALM // STANDBY</string>
+    <string name="time_colon">:</string>
+
+    <string name="widget_glass_horizon_name">Graphium Glass Horizon</string>
+    <string name="widget_glass_horizon_desc">Spatial translucent glass bar with bold/light time, date, and next alarm.</string>
+    <string name="widget_glass_horizon_size">4 × 1 · Resizable</string>
+
+    <string name="widget_kinetic_dual_name">Graphium Kinetic Dual</string>
+    <string name="widget_kinetic_dual_desc">Hybrid analog-digital dashboard pairing a live orbital dial with digital seconds and alarm.</string>
+    <string name="widget_kinetic_dual_size">4 × 2 · Resizable</string>
+
+    <!-- Actions & messages -->
+    <string name="action_add_widget">Add to Home</string>
+    <string name="action_configure">Configure</string>
+    <string name="pin_request_sent">Follow the launcher prompt to place %1$s on your home screen.</string>
+    <string name="pin_not_supported">Long-press your home screen → Widgets → Graphium Widgets to add %1$s.</string>
+    <string name="coming_soon_hint">Weather, Battery, and Calendar Graphium widgets are planned next.</string>
+
+    <!-- World clock defaults & config -->
+    <string name="world_clock_local_label">Local</string>
+    <string name="world_clock_default_city_1">New York</string>
+    <string name="world_clock_default_city_2">Tokyo</string>
+    <string name="world_clock_config_title">Customize World Clock</string>
+    <string name="world_clock_config_subtitle">Choose two cities to display alongside your local time.</string>
+    <string name="world_clock_city_1_label">First City</string>
+    <string name="world_clock_city_2_label">Second City</string>
+    <string name="action_save_widget">Save Widget</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Task widget configuration UI -->
+    <string name="task_widget_config_title">Widget Preferences</string>
+    <string name="config_reset">Reset</string>
+    <string name="config_cancel">Cancel</string>
+    <string name="config_save">Save</string>
+
+    <!-- Task widget names, descriptions & sizes -->
+    <string name="widget_connectivity_name">Graphium Connectivity Hub</string>
+    <string name="widget_connectivity_desc">4 customizable quick-access tiles for Wi-Fi, Bluetooth, Internet, Hotspot, Airplane, NFC, VPN, or Battery.</string>
+    <string name="widget_connectivity_size">4 × 2 · Configurable</string>
+
+    <string name="widget_notes_name">Graphium Quick Note</string>
+    <string name="widget_notes_desc">Pin an editable note on your home screen and jump directly into Graphium Notes.</string>
+    <string name="widget_notes_size">4 × 2 · Configurable</string>
+
+    <string name="widget_call_name">Graphium Quick Call</string>
+    <string name="widget_call_desc">One-tap speed dial tiles paired with instant access to Graphium Dialer.</string>
+    <string name="widget_call_size">4 × 2 · Configurable</string>
+
+    <string name="widget_contacts_name">Graphium Favorite Contact</string>
+    <string name="widget_contacts_desc">Pin a favorite person with initials badge and direct Call, SMS, and Contacts shortcuts.</string>
+    <string name="widget_contacts_size">4 × 2 · Configurable</string>
+
+    <string name="widget_sms_name">Graphium Quick SMS</string>
+    <string name="widget_sms_desc">Send a prefilled quick text in one tap or jump straight to Messages and Compose.</string>
+    <string name="widget_sms_size">4 × 2 · Configurable</string>
+
+    <string name="widget_alarm_name">Graphium Alarm Hub</string>
+    <string name="widget_alarm_desc">Live next-alarm readout with a customizable 1-tap quick alarm creator.</string>
+    <string name="widget_alarm_size">4 × 2 · Configurable</string>
+
+    <string name="widget_timer_name">Graphium Quick Timer</string>
+    <string name="widget_timer_desc">Three customizable countdown timer presets that start in a single tap.</string>
+    <string name="widget_timer_size">4 × 2 · Configurable</string>
+
+    <string name="widget_stopwatch_name">Graphium Live Stopwatch</string>
+    <string name="widget_stopwatch_desc">Interactive home-screen stopwatch with Start, Pause, Resume, and Reset controls.</string>
+    <string name="widget_stopwatch_size">4 × 2 · Configurable</string>
+
+    <string name="widget_media_name">Graphium Media Deck</string>
+    <string name="widget_media_desc">Universal Previous, Play/Pause, and Next transport bar with configurable media app launcher.</string>
+    <string name="widget_media_size">4 × 2 · Configurable</string>
+
+    <string name="widget_calculator_name">Graphium Calculator Hub</string>
+    <string name="widget_calculator_desc">Direct home-screen launcher for Graphium Calculator and Unit Converter with custom notes.</string>
+    <string name="widget_calculator_size">4 × 2 · Configurable</string>
+
+    <string name="widget_automation_name">Graphium Automation Hub</string>
+    <string name="widget_automation_desc">Pin routine notes and jump straight to Graphium Automation rules or create a new rule.</string>
+    <string name="widget_automation_size">4 × 2 · Configurable</string>
+</resources>

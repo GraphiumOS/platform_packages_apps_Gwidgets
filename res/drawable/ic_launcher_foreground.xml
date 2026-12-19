@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M37,31h34c4.42,0 8,3.58 8,8v34c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V39C29,34.58 32.58,31 37,31z" />
+
+    <!-- Elevated White Bento Container -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,29h34c4.42,0 8,3.58 8,8v34c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V37C29,32.58 32.58,29 37,29z" />
+
+    <!-- Top-Left Wide Widget Tile (primary indigo) -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M39,35h14c2.21,0 4,1.79 4,4v9c0,2.21 -1.79,4 -4,4H39c-2.21,0 -4,-1.79 -4,-4v-9C35,36.79 36.79,35 39,35z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40.5,41h11c1.1,0 2,0.9 2,2v0c0,1.1 -0.9,2 -2,2h-11c-1.1,0 -2,-0.9 -2,-2v0C38.5,41.9 39.4,41 40.5,41z" />
+
+    <!-- Top-Right Compact Widget Tile (bright highlight) -->
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M65,35h4c2.21,0 4,1.79 4,4v9c0,2.21 -1.79,4 -4,4h-4c-2.21,0 -4,-1.79 -4,-4v-9C61,36.79 62.79,35 65,35z" />
+
+    <!-- Bottom-Left Compact Widget Tile (pastel) -->
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M39,56h4c2.21,0 4,1.79 4,4v9c0,2.21 -1.79,4 -4,4h-4c-2.21,0 -4,-1.79 -4,-4v-9C35,57.79 36.79,56 39,56z" />
+
+    <!-- Bottom-Right Wide Widget Tile (deep indigo) -->
+    <path
+        android:fillColor="#FF1B3FA8"
+        android:pathData="M55,56h14c2.21,0 4,1.79 4,4v9c0,2.21 -1.79,4 -4,4H55c-2.21,0 -4,-1.79 -4,-4v-9C51,57.79 52.79,56 55,56z" />
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M56.5,62.5h11c1.1,0 2,0.9 2,2v0c0,1.1 -0.9,2 -2,2h-11c-1.1,0 -2,-0.9 -2,-2v0C54.5,63.4 55.4,62.5 56.5,62.5z" />
+</vector>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <!-- Deep futuristic obsidian dial base -->
+    <path
+        android:fillColor="@color/graphium_widget_hud_surface"
+        android:pathData="M 120,8 A 112,112 0 1,1 119.99,8 Z" />
+
+    <!-- Outermost seconds orbit track -->
+    <path
+        android:strokeAlpha="0.35"
+        android:strokeColor="@color/graphium_widget_hud_accent"
+        android:strokeWidth="1.5"
+        android:pathData="M 120,16 A 104,104 0 1,1 119.99,16 Z" />
+
+    <!-- Segmented HUD quadrant arcs -->
+    <path
+        android:strokeColor="@color/graphium_widget_hud_accent"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5"
+        android:pathData="M 148,20 A 104,104 0 0,1 220,92
+            M 220,148 A 104,104 0 0,1 148,220
+            M 92,220 A 104,104 0 0,1 20,148
+            M 20,92 A 104,104 0 0,1 92,20" />
+
+    <!-- Minute orbital ring -->
+    <path
+        android:strokeAlpha="0.32"
+        android:strokeColor="@color/graphium_widget_hud_on_surface"
+        android:strokeWidth="1.4"
+        android:pathData="M 120,38 A 82,82 0 1,1 119.99,38 Z" />
+
+    <!-- Hour orbital ring -->
+    <path
+        android:strokeAlpha="0.28"
+        android:strokeColor="@color/graphium_widget_hud_on_surface"
+        android:strokeWidth="1.4"
+        android:pathData="M 120,68 A 52,52 0 1,1 119.99,68 Z" />
+
+    <!-- Cardinal degree ticks -->
+    <path
+        android:strokeColor="@color/graphium_widget_hud_accent"
+        android:strokeLineCap="round"
+        android:strokeWidth="3"
+        android:pathData="M 120,24 L 120,34 M 206,120 L 216,120 M 120,206 L 120,216 M 24,120 L 34,120" />
+
+    <!-- Center HUD reticle -->
+    <path
+        android:strokeAlpha="0.55"
+        android:strokeColor="@color/graphium_widget_hud_accent"
+        android:strokeWidth="1.5"
+        android:pathData="M 111,120 L 129,120 M 120,111 L 120,129" />
+
+    <path
+        android:fillColor="@color/graphium_widget_hud_accent"
+        android:pathData="M 120,116.5 A 3.5,3.5 0 1,1 119.99,116.5 Z" />
+</vector>

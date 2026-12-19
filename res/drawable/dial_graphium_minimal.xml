@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <!-- Circular Material You face -->
+    <path
+        android:fillColor="@color/graphium_widget_surface"
+        android:strokeColor="@color/graphium_widget_surface_ring"
+        android:strokeWidth="4"
+        android:pathData="M 120,10 A 110,110 0 1,1 119.99,10 Z" />
+
+    <!-- Cardinal hour pills (12, 3, 6, 9) -->
+    <path
+        android:strokeColor="@color/graphium_clock_tick_major"
+        android:strokeLineCap="round"
+        android:strokeWidth="6"
+        android:pathData="M 120,24 L 120,38 M 202,120 L 216,120 M 120,202 L 120,216 M 24,120 L 38,120" />
+
+    <!-- Minor hour dots (1, 2, 4, 5, 7, 8, 10, 11) -->
+    <path
+        android:fillColor="@color/graphium_clock_tick_minor"
+        android:pathData="M 166.0,36.8 A 3.5,3.5 0 1,1 165.99,36.8 Z
+            M 199.7,70.5 A 3.5,3.5 0 1,1 199.69,70.5 Z
+            M 199.7,162.5 A 3.5,3.5 0 1,1 199.69,162.5 Z
+            M 166.0,196.2 A 3.5,3.5 0 1,1 165.99,196.2 Z
+            M 74.0,196.2 A 3.5,3.5 0 1,1 73.99,196.2 Z
+            M 40.3,162.5 A 3.5,3.5 0 1,1 40.29,162.5 Z
+            M 40.3,70.5 A 3.5,3.5 0 1,1 40.29,70.5 Z
+            M 74.0,36.8 A 3.5,3.5 0 1,1 73.99,36.8 Z" />
+</vector>

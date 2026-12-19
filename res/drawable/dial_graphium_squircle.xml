@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <!-- Soft Material You squircle outer container -->
+    <path
+        android:fillColor="@color/graphium_widget_surface"
+        android:pathData="M 76,12 L 164,12 C 208,12 228,32 228,76 L 228,164 C 228,208 208,228 164,228 L 76,228 C 32,228 12,208 12,164 L 12,76 C 12,32 32,12 76,12 Z" />
+
+    <!-- Subtle inner dial circle -->
+    <path
+        android:fillColor="@color/graphium_widget_surface_alt"
+        android:pathData="M 120,34 A 86,86 0 1,1 119.99,34 Z" />
+
+    <!-- Bold cardinal dot accents -->
+    <path
+        android:fillColor="@color/graphium_clock_tick_major"
+        android:pathData="M 120,42 A 5,5 0 1,1 119.99,42 Z
+            M 193,115 A 5,5 0 1,1 192.99,115 Z
+            M 120,188 A 5,5 0 1,1 119.99,188 Z
+            M 47,115 A 5,5 0 1,1 46.99,115 Z" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <path
+        android:strokeColor="@color/graphium_clock_minute_hand"
+        android:strokeLineCap="round"
+        android:strokeWidth="8.5"
+        android:pathData="M 120,120 L 120,34" />
+</vector>

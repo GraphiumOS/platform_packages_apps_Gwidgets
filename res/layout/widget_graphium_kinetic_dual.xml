@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_graphium_widget_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="8dp"
+    android:paddingTop="6dp"
+    android:paddingEnd="10dp"
+    android:paddingBottom="6dp">
+
+    <AnalogClock
+        android:id="@+id/kinetic_analog_clock"
+        android:layout_width="116dp"
+        android:layout_height="116dp"
+        android:contentDescription="@string/widget_kinetic_dual_name"
+        android:dial="@drawable/dial_graphium_orbital"
+        android:hand_hour="@drawable/hand_graphium_orbital_hour"
+        android:hand_minute="@drawable/hand_graphium_orbital_minute"
+        android:hand_second="@drawable/hand_graphium_orbital_second"
+        tools:targetApi="31" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextClock
+            android:id="@+id/kinetic_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:format12Hour="EEE, MMM d"
+            android:format24Hour="EEE, MMM d"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="@color/graphium_widget_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <TextClock
+                android:id="@+id/kinetic_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:format12Hour="h:mm"
+                android:format24Hour="HH:mm"
+                android:includeFontPadding="false"
+                android:letterSpacing="-0.03"
+                android:maxLines="1"
+                android:textColor="@color/graphium_widget_on_surface"
+                android:textSize="38sp" />
+
+            <TextClock
+                android:id="@+id/kinetic_seconds"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:fontFamily="monospace"
+                android:format12Hour="ss"
+                android:format24Hour="ss"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingBottom="4dp"
+                android:textColor="@color/graphium_widget_primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/kinetic_alarm_pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_graphium_widget_date_pill"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="7dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="7dp"
+            android:paddingBottom="2dp">
+
+            <ImageView
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:contentDescription="@string/stacked_alarm_content_desc"
+                android:src="@drawable/ic_alarm" />
+
+            <TextView
+                android:id="@+id/clock_next_alarm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="@string/stacked_no_alarm"
+                android:textColor="@color/graphium_widget_on_surface"
+                android:textSize="12sp"
+                tools:text="@string/stacked_next_alarm_sample" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

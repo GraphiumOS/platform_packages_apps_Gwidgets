@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="4dp">
+
+    <AnalogClock
+        android:id="@+id/analog_clock"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:contentDescription="@string/widget_orbital_analog_name"
+        android:dial="@drawable/dial_graphium_orbital"
+        android:hand_hour="@drawable/hand_graphium_orbital_hour"
+        android:hand_minute="@drawable/hand_graphium_orbital_minute"
+        android:hand_second="@drawable/hand_graphium_orbital_second"
+        tools:targetApi="31" />
+
+</FrameLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <!-- Radial vector beam -->
+    <path
+        android:strokeColor="@color/graphium_widget_hud_accent"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5"
+        android:pathData="M 120,120 L 120,78" />
+
+    <!-- Orbiting hollow planet ring on R=52 track -->
+    <path
+        android:fillColor="@color/graphium_widget_hud_surface"
+        android:strokeColor="@color/graphium_widget_hud_accent"
+        android:strokeWidth="5"
+        android:pathData="M 120,58 A 10,10 0 1,1 119.99,58 Z" />
+</vector>

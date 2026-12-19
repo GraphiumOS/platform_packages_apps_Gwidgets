@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="graphium_widget_corner_radius">28dp</dimen>
+    <dimen name="graphium_widget_inner_radius">20dp</dimen>
+    <dimen name="graphium_widget_capsule_radius">56dp</dimen>
+    <dimen name="graphium_widget_pill_radius">100dp</dimen>
+</resources>

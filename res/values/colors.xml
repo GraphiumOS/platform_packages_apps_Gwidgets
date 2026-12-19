@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Material 3 Graphium light fallback palette (API 24-30) -->
+    <color name="graphium_widget_surface">#FFEAF0FB</color>
+    <color name="graphium_widget_surface_alt">#FFD3E3FD</color>
+    <color name="graphium_widget_surface_scallop">#FFD7E3FF</color>
+    <color name="graphium_widget_surface_ring">#FFC3D7F8</color>
+    <color name="graphium_widget_primary">#FF0B57D0</color>
+    <color name="graphium_widget_primary_container">#FFD3E3FD</color>
+    <color name="graphium_widget_on_surface">#FF1B1F27</color>
+    <color name="graphium_widget_on_surface_variant">#FF444B57</color>
+    <color name="graphium_widget_tertiary">#FF7D5260</color>
+    <color name="graphium_widget_tertiary_container">#FFFFD8E4</color>
+
+    <!-- Analog clock hand & dial tokens -->
+    <color name="graphium_clock_hour_hand">#FF0B57D0</color>
+    <color name="graphium_clock_minute_hand">#FF1E2A3D</color>
+    <color name="graphium_clock_second_hand">#FF8C4A60</color>
+    <color name="graphium_clock_center_dot">#FFEAF0FB</color>
+    <color name="graphium_clock_tick_major">#FF0B57D0</color>
+    <color name="graphium_clock_tick_minor">#FF7B8BA6</color>
+
+    <!-- Transparent / frosted widget text -->
+    <color name="graphium_widget_transparent_text">#FFFFFFFF</color>
+    <color name="graphium_widget_transparent_subtext">#E6FFFFFF</color>
+    <color name="graphium_widget_scrim">#33000000</color>
+
+    <!-- Futuristic HUD, Glass & Split-Flap tokens -->
+    <color name="graphium_widget_hud_surface">#FF141B29</color>
+    <color name="graphium_widget_hud_surface_alt">#FF1E293D</color>
+    <color name="graphium_widget_hud_on_surface">#FFEAF2FF</color>
+    <color name="graphium_widget_hud_accent">#FF64B5F6</color>
+    <color name="graphium_widget_glass_fill_start">#4DFFFFFF</color>
+    <color name="graphium_widget_glass_fill_end">#26DCE6F5</color>
+    <color name="graphium_widget_glass_stroke">#6BFFFFFF</color>
+    <color name="graphium_widget_glass_pill_fill">#240D1117</color>
+    <color name="graphium_widget_glass_text_primary">#FF1B2B48</color>
+    <color name="graphium_widget_glass_text_secondary">#FF324666</color>
+    <color name="graphium_widget_glass_accent">#FF0B57D0</color>
+    <color name="graphium_widget_glass_shadow">#4DFFFFFF</color>
+    <color name="graphium_widget_split_seam">#33000000</color>
+
+    <!-- App UI accents -->
+    <color name="app_surface">#FFF7F9FC</color>
+    <color name="app_card_preview_bg">#FFE3EAF6</color>
+
+    <!-- Adaptive launcher icon palette (Light fallback API 24-30) -->
+    <color name="ic_launcher_bg">#FFDCE8FD</color>
+    <color name="ic_launcher_clock_bg">#FF0B57D0</color>
+    <color name="ic_launcher_clock_hands">#FFFFFFFF</color>
+    <color name="ic_launcher_tile_secondary">#FF3B5A8C</color>
+    <color name="ic_launcher_tile_tertiary">#FF8C4A60</color>
+</resources>

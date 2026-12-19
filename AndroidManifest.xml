@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest package="com.graphium.widgetprovider"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="261215001"
+    android:versionName="1.1.1">
+
+    <queries>
+        <package android:name="com.graphium.notes" />
+        <package android:name="com.graphium.dialer" />
+        <package android:name="com.graphium.contacts" />
+        <package android:name="com.graphium.messages" />
+        <package android:name="com.graphium.clock" />
+        <package android:name="com.graphium.musicplayer" />
+        <package android:name="com.graphium.mediaplayer" />
+        <package android:name="com.graphium.calculator" />
+        <package android:name="com.android.automation" />
+        <intent>
+            <action android:name="android.intent.action.SHOW_ALARMS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SET_ALARM" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SHOW_TIMERS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SET_TIMER" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Widgets">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".widget.clock.WorldClockConfigActivity"
+            android:exported="true"
+            android:label="@string/world_clock_config_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".widget.task.TaskWidgetConfigActivity"
+            android:exported="true"
+            android:label="@string/task_widget_config_title"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <!-- 1. Graphium Scalloped Analog Clock -->
+        <receiver
+            android:name=".widget.clock.GraphiumScallopedAnalogWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_scalloped_analog_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_scalloped_analog" />
+        </receiver>
+
+        <!-- 2. Graphium Stacked Digital Clock -->
+        <receiver
+            android:name=".widget.clock.GraphiumStackedDigitalWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_stacked_digital_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_stacked_digital" />
+        </receiver>
+
+        <!-- 2b. Graphium Capsule Digital Clock (Inline Hour:Minute) -->
+        <receiver
+            android:name=".widget.clock.GraphiumCapsuleDigitalWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_capsule_digital_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_capsule_digital" />
+        </receiver>
+
+        <!-- 3. Graphium Pill Digital Clock -->
+        <receiver
+            android:name=".widget.clock.GraphiumPillDigitalWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_pill_digital_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_pill_digital" />
+        </receiver>
+
+        <!-- 4. Graphium Minimal Analog Clock -->
+        <receiver
+            android:name=".widget.clock.GraphiumMinimalAnalogWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_minimal_analog_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_minimal_analog" />
+        </receiver>
+
+        <!-- 5. Graphium Squircle Analog Clock -->
+        <receiver
+            android:name=".widget.clock.GraphiumSquircleAnalogWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_squircle_analog_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_squircle_analog" />
+        </receiver>
+
+        <!-- 6. Graphium World Clock (Dual City, Reconfigurable) -->
+        <receiver
+            android:name=".widget.clock.GraphiumWorldClockWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_world_clock_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_world_clock" />
+        </receiver>
+
+        <!-- 7. Graphium Orbital Chrono (Future Lab) -->
+        <receiver
+            android:name=".widget.clock.GraphiumOrbitalAnalogWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_orbital_analog_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_orbital_analog" />
+        </receiver>
+
+        <!-- 8. Graphium Clover Morph (Future Lab) -->
+        <receiver
+            android:name=".widget.clock.GraphiumCloverAnalogWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_clover_analog_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_clover_analog" />
+        </receiver>
+
+        <!-- 9. Graphium Split-Flap Matrix (Future Lab) -->
+        <receiver
+            android:name=".widget.clock.GraphiumSplitFlapWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_split_flap_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_split_flap" />
+        </receiver>
+
+        <!-- 10. Graphium Cyber HUD (Future Lab) -->
+        <receiver
+            android:name=".widget.clock.GraphiumCyberHudWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_cyber_hud_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_cyber_hud" />
+        </receiver>
+
+        <!-- 11. Graphium Glass Horizon (Future Lab) -->
+        <receiver
+            android:name=".widget.clock.GraphiumGlassHorizonWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_glass_horizon_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_glass_horizon" />
+        </receiver>
+
+        <!-- 12. Graphium Kinetic Dual (Future Lab Hybrid) -->
+        <receiver
+            android:name=".widget.clock.GraphiumKineticDualWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_kinetic_dual_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_kinetic_dual" />
+        </receiver>
+
+        <!-- 13. Graphium Connectivity Hub -->
+        <receiver
+            android:name=".widget.task.ConnectivityWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_connectivity_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_connectivity" />
+        </receiver>
+
+        <!-- 14. Graphium Quick Note -->
+        <receiver
+            android:name=".widget.task.NotesWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_notes_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_notes" />
+        </receiver>
+
+        <!-- 15. Graphium Quick Call -->
+        <receiver
+            android:name=".widget.task.CallWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_call_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_call" />
+        </receiver>
+
+        <!-- 16. Graphium Favorite Contact -->
+        <receiver
+            android:name=".widget.task.ContactsWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_contacts_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_contacts" />
+        </receiver>
+
+        <!-- 17. Graphium Quick SMS -->
+        <receiver
+            android:name=".widget.task.SmsWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_sms_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_sms" />
+        </receiver>
+
+        <!-- 18. Graphium Alarm Hub -->
+        <receiver
+            android:name=".widget.task.AlarmWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_alarm_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_alarm" />
+        </receiver>
+
+        <!-- 19. Graphium Quick Timer -->
+        <receiver
+            android:name=".widget.task.TimerWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_timer_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_timer" />
+        </receiver>
+
+        <!-- 20. Graphium Live Stopwatch -->
+        <receiver
+            android:name=".widget.task.StopwatchWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_stopwatch_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.graphium.widgetprovider.ACTION_SW_TOGGLE" />
+                <action android:name="com.graphium.widgetprovider.ACTION_SW_RESET" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_stopwatch" />
+        </receiver>
+
+        <!-- 21. Graphium Media Deck -->
+        <receiver
+            android:name=".widget.task.MediaWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_media_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.graphium.widgetprovider.ACTION_MEDIA_PREV" />
+                <action android:name="com.graphium.widgetprovider.ACTION_MEDIA_PLAY_PAUSE" />
+                <action android:name="com.graphium.widgetprovider.ACTION_MEDIA_NEXT" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_media" />
+        </receiver>
+
+        <!-- 22. Graphium Calculator Hub -->
+        <receiver
+            android:name=".widget.task.CalculatorWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_calculator_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_calculator" />
+        </receiver>
+
+        <!-- 23. Graphium Automation Hub -->
+        <receiver
+            android:name=".widget.task.AutomationWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_automation_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_graphium_automation" />
+        </receiver>
+
+    </application>
+
+</manifest>

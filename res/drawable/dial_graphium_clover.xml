@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <!-- Expressive 4-leaf organic clover silhouette -->
+    <path
+        android:fillColor="@color/graphium_widget_surface"
+        android:pathData="M 204.00,120.00
+            C 204.00,140.00 230.31,170.91 200.61,200.61
+            C 170.91,230.31 140.00,204.00 120.00,204.00
+            C 100.00,204.00 69.09,230.31 39.39,200.61
+            C 9.69,170.91 36.00,140.00 36.00,120.00
+            C 36.00,100.00 9.69,69.09 39.39,39.39
+            C 69.09,9.69 100.00,36.00 120.00,36.00
+            C 140.00,36.00 170.91,9.69 200.61,39.39
+            C 230.31,69.09 204.00,100.00 204.00,120.00 Z" />
+
+    <!-- Layered two-tone inner core -->
+    <path
+        android:fillColor="@color/graphium_widget_surface_alt"
+        android:pathData="M 120,62 A 58,58 0 1,1 119.99,62 Z" />
+
+    <!-- Cardinal micro pills -->
+    <path
+        android:strokeColor="@color/graphium_clock_tick_major"
+        android:strokeLineCap="round"
+        android:strokeWidth="5"
+        android:pathData="M 120,45 L 120,53 M 187,120 L 195,120 M 120,187 L 120,195 M 45,120 L 53,120" />
+
+    <!-- Diagonal petal accent dots -->
+    <path
+        android:fillColor="@color/graphium_clock_tick_minor"
+        android:pathData="M 180.8,176.8 A 4,4 0 1,1 180.79,176.8 Z
+            M 59.2,176.8 A 4,4 0 1,1 59.19,176.8 Z
+            M 59.2,55.2 A 4,4 0 1,1 59.19,55.2 Z
+            M 180.8,55.2 A 4,4 0 1,1 180.79,55.2 Z" />
+</vector>

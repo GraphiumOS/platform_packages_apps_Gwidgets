@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_graphium_glass_card"
+    android:baselineAligned="false"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="10dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="10dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextClock
+            android:id="@+id/glass_hours"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:format12Hour="hh"
+            android:format24Hour="HH"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.03"
+            android:maxLines="1"
+            android:shadowColor="@color/graphium_widget_glass_shadow"
+            android:shadowDy="1"
+            android:shadowRadius="2.5"
+            android:textColor="@color/graphium_widget_glass_accent"
+            android:textSize="46sp" />
+
+        <TextView
+            android:id="@+id/glass_colon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false"
+            android:paddingStart="1dp"
+            android:paddingEnd="1dp"
+            android:shadowColor="@color/graphium_widget_glass_shadow"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            android:text="@string/time_colon"
+            android:textColor="@color/graphium_widget_glass_accent"
+            android:textSize="40sp" />
+
+        <TextClock
+            android:id="@+id/glass_minutes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:format12Hour="mm"
+            android:format24Hour="mm"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.02"
+            android:maxLines="1"
+            android:shadowColor="@color/graphium_widget_glass_shadow"
+            android:shadowDy="1"
+            android:shadowRadius="2.5"
+            android:textColor="@color/graphium_widget_glass_text_primary"
+            android:textSize="46sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/glass_meta_column"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:gravity="end"
+        android:orientation="vertical">
+
+        <TextClock
+            android:id="@+id/glass_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:format12Hour="EEE, MMM d"
+            android:format24Hour="EEE, MMM d"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:shadowColor="@color/graphium_widget_glass_shadow"
+            android:shadowDy="1"
+            android:shadowRadius="2"
+            android:textColor="@color/graphium_widget_glass_text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/glass_alarm_pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/bg_graphium_glass_pill"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="6dp"
+            android:paddingBottom="2dp">
+
+            <ImageView
+                android:layout_width="11dp"
+                android:layout_height="11dp"
+                android:contentDescription="@string/stacked_alarm_content_desc"
+                android:src="@drawable/ic_alarm_glass" />
+
+            <TextView
+                android:id="@+id/clock_next_alarm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="@string/stacked_no_alarm"
+                android:textColor="@color/graphium_widget_glass_text_secondary"
+                android:textSize="11sp"
+                tools:text="@string/stacked_next_alarm_sample" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

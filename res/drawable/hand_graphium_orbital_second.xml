@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="340dp"
+    android:height="340dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240"
+    tools:ignore="VectorRaster">
+
+    <!-- Subtle comet arc trail along R=104 track -->
+    <path
+        android:strokeAlpha="0.55"
+        android:strokeColor="@color/graphium_clock_second_hand"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5"
+        android:pathData="M 96,18.8 A 104,104 0 0,1 120,16" />
+
+    <!-- Glowing orbiting beacon dot -->
+    <path
+        android:fillColor="@color/graphium_clock_second_hand"
+        android:pathData="M 120,10.5 A 5.5,5.5 0 1,1 119.99,10.5 Z" />
+</vector>

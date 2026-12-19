@@ -1,0 +1,29 @@
+// GraphiumOS Gwidgets (com.graphium.widgetprovider), built from source.
+// Soong port of AndroidStudioProjects/Widgets. Included by vendor/graphium/config/common.mk.
+
+android_app {
+    name: "Gwidgets",
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    sdk_version: "current",
+    min_sdk_version: "24",
+    target_sdk_version: "36",
+    product_specific: true,
+
+    optimize: {
+        enabled: false,
+    },
+
+    static_libs: [
+        "androidx.activity_activity-ktx",
+        "androidx.appcompat_appcompat",
+        "androidx-constraintlayout_constraintlayout",
+        "androidx.core_core-ktx",
+        "com.google.android.material_material",
+    ],
+}

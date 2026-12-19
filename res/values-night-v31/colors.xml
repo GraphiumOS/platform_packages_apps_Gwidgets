@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material You Dynamic Color tokens for Android 12+ (Dark) -->
+    <color name="graphium_widget_surface">@android:color/system_neutral1_800</color>
+    <color name="graphium_widget_surface_alt">@android:color/system_neutral2_700</color>
+    <color name="graphium_widget_surface_scallop">@android:color/system_accent2_800</color>
+    <color name="graphium_widget_surface_ring">@android:color/system_accent2_700</color>
+    <color name="graphium_widget_primary">@android:color/system_accent1_200</color>
+    <color name="graphium_widget_primary_container">@android:color/system_accent1_700</color>
+    <color name="graphium_widget_on_surface">@android:color/system_neutral1_100</color>
+    <color name="graphium_widget_on_surface_variant">@android:color/system_neutral2_200</color>
+    <color name="graphium_widget_tertiary">@android:color/system_accent3_200</color>
+    <color name="graphium_widget_tertiary_container">@android:color/system_accent3_700</color>
+
+    <!-- Analog clock hand & dial tokens (Dark Dynamic) -->
+    <color name="graphium_clock_hour_hand">@android:color/system_accent1_200</color>
+    <color name="graphium_clock_minute_hand">@android:color/system_accent1_100</color>
+    <color name="graphium_clock_second_hand">@android:color/system_accent3_200</color>
+    <color name="graphium_clock_center_dot">@android:color/system_accent2_800</color>
+    <color name="graphium_clock_tick_major">@android:color/system_accent1_200</color>
+    <color name="graphium_clock_tick_minor">@android:color/system_accent2_400</color>
+
+    <!-- Futuristic HUD, Glass & Split-Flap tokens (Dark Dynamic) -->
+    <color name="graphium_widget_hud_surface">@android:color/system_neutral1_900</color>
+    <color name="graphium_widget_hud_surface_alt">@android:color/system_neutral2_800</color>
+    <color name="graphium_widget_hud_on_surface">@android:color/system_neutral1_50</color>
+    <color name="graphium_widget_hud_accent">@android:color/system_accent1_200</color>
+    <color name="graphium_widget_glass_fill_start">#6B0A0D12</color>
+    <color name="graphium_widget_glass_fill_end">#4D141922</color>
+    <color name="graphium_widget_glass_stroke">#45FFFFFF</color>
+    <color name="graphium_widget_glass_pill_fill">#2BFFFFFF</color>
+    <color name="graphium_widget_glass_text_primary">@android:color/system_accent1_50</color>
+    <color name="graphium_widget_glass_text_secondary">@android:color/system_accent2_100</color>
+    <color name="graphium_widget_glass_accent">@android:color/system_accent1_200</color>
+    <color name="graphium_widget_glass_shadow">#73000000</color>
+    <color name="graphium_widget_split_seam">#66000000</color>
+
+    <!-- App UI accents -->
+    <color name="app_surface">@android:color/system_neutral1_900</color>
+    <color name="app_card_preview_bg">@android:color/system_neutral2_900</color>
+
+    <!-- Adaptive launcher icon palette (Dark Material You Dynamic) -->
+    <color name="ic_launcher_bg">@android:color/system_neutral1_900</color>
+    <color name="ic_launcher_clock_bg">@android:color/system_accent1_200</color>
+    <color name="ic_launcher_clock_hands">@android:color/system_accent1_900</color>
+    <color name="ic_launcher_tile_secondary">@android:color/system_accent2_300</color>
+    <color name="ic_launcher_tile_tertiary">@android:color/system_accent3_200</color>
+</resources>
